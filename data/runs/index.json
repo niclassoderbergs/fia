@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-28T03:45:13.507Z",
+  "updatedAt": "2026-11-29T04:19:16.201Z",
   "runs": [
+    {
+      "id": "20261129-041145",
+      "startedAt": "2026-11-29T04:11:45.185Z",
+      "finishedAt": "2026-11-29T04:19:16.201Z",
+      "durationMs": 451016,
+      "status": "success",
+      "triggeredBy": "cron",
+      "dryRun": false,
+      "totals": {
+        "dsos": 176,
+        "gridAreas": 276,
+        "brpRelations": 1877,
+        "retailers": 265,
+        "brpParties": 89,
+        "bsps": 36,
+        "banks": 32
+      },
+      "changeCount": 0,
+      "error": null
+    },
     {
       "id": "20261128-033742",
       "startedAt": "2026-11-28T03:37:42.557Z",
