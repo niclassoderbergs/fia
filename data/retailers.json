@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-25T04:09:58.094Z",
-  "runId": "20261125-040958",
+  "fetchedAt": "2026-11-30T03:41:07.057Z",
+  "runId": "20261130-034107",
   "source": "/EXP01/Retailers",
-  "count": 265,
+  "count": 268,
   "rows": [
     {
       "reCode": "10000",
@@ -1007,6 +1007,12 @@
       "country": "SE"
     },
     {
+      "reCode": "45X000000000121G",
+      "reName": "Aros Commodities A/S",
+      "codingScheme": "EIC",
+      "country": "SE"
+    },
+    {
       "reCode": "45X000000000203E",
       "reName": "Odigo Energy ApS",
       "codingScheme": "EIC",
@@ -1027,6 +1033,12 @@
     {
       "reCode": "45X000000000279I",
       "reName": "Nidaros Energy ApS",
+      "codingScheme": "EIC",
+      "country": "SE"
+    },
+    {
+      "reCode": "45X000000000293O",
+      "reName": "In Commodities Stack A/S",
       "codingScheme": "EIC",
       "country": "SE"
     },
@@ -1153,6 +1165,12 @@
     {
       "reCode": "5790002415494",
       "reName": "In Commodities A/S",
+      "codingScheme": "GS1",
+      "country": "SE"
+    },
+    {
+      "reCode": "5790002607028",
+      "reName": "Helios Power Trading A/S",
       "codingScheme": "GS1",
       "country": "SE"
     },

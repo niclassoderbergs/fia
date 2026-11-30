@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-18T03:43:35.774Z",
-  "runId": "20261118-034335",
+  "fetchedAt": "2026-11-30T03:41:07.057Z",
+  "runId": "20261130-034107",
   "source": "/EXP01/BalanceResponsibleParties",
-  "count": 89,
+  "count": 92,
   "rows": [
     {
       "brpCode": "10000",
@@ -257,6 +257,15 @@
       "validityEnd": "2029-12-31T23:00:00"
     },
     {
+      "brpCode": "45X000000000121G",
+      "brpName": "Aros Commodities A/S",
+      "businessId": "43398288",
+      "codingScheme": "EIC",
+      "country": "SE",
+      "validityStart": "2022-09-30T22:00:00",
+      "validityEnd": "2029-12-31T23:00:00"
+    },
+    {
       "brpCode": "45X000000000203E",
       "brpName": "Odigo Energy ApS",
       "businessId": "44811960",
@@ -290,6 +299,15 @@
       "codingScheme": "EIC",
       "country": "SE",
       "validityStart": "2026-03-31T22:00:00",
+      "validityEnd": "2029-12-31T23:00:00"
+    },
+    {
+      "brpCode": "45X000000000293O",
+      "brpName": "In Commodities Stack A/S",
+      "businessId": "46585399",
+      "codingScheme": "EIC",
+      "country": "SE",
+      "validityStart": "2026-10-06T22:00:00",
       "validityEnd": "2029-12-31T23:00:00"
     },
     {
@@ -407,6 +425,15 @@
       "codingScheme": "GS1",
       "country": "SE",
       "validityStart": "2021-01-31T23:00:00",
+      "validityEnd": "2029-12-31T23:00:00"
+    },
+    {
+      "brpCode": "5790002607028",
+      "brpName": "Helios Power Trading A/S",
+      "businessId": "41622296",
+      "codingScheme": "GS1",
+      "country": "SE",
+      "validityStart": "2024-06-18T22:00:00",
       "validityEnd": "2029-12-31T23:00:00"
     },
     {
