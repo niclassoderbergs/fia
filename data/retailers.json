@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-30T03:41:07.057Z",
-  "runId": "20261130-034107",
+  "fetchedAt": "2026-12-01T04:13:38.070Z",
+  "runId": "20261201-041338",
   "source": "/EXP01/Retailers",
-  "count": 268,
+  "count": 266,
   "rows": [
     {
       "reCode": "10000",
@@ -1109,12 +1109,6 @@
       "country": "SE"
     },
     {
-      "reCode": "48500",
-      "reName": "Kinect Energy Sweden AB",
-      "codingScheme": "NSE",
-      "country": "SE"
-    },
-    {
       "reCode": "48700",
       "reName": "Elkraft Sverige AB",
       "codingScheme": "NSE",
@@ -1597,12 +1591,6 @@
     {
       "reCode": "82540",
       "reName": "Mariehamns Energi Ab",
-      "codingScheme": "NSE",
-      "country": "SE"
-    },
-    {
-      "reCode": "82550",
-      "reName": "Kinect Energy Åland",
       "codingScheme": "NSE",
       "country": "SE"
     },

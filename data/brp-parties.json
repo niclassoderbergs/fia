@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-30T03:41:07.057Z",
-  "runId": "20261130-034107",
+  "fetchedAt": "2026-12-01T04:13:38.070Z",
+  "runId": "20261201-041338",
   "source": "/EXP01/BalanceResponsibleParties",
-  "count": 92,
+  "count": 91,
   "rows": [
     {
       "brpCode": "10000",
@@ -353,15 +353,6 @@
       "codingScheme": "EIC",
       "country": "SE",
       "validityStart": "2026-07-31T22:00:00",
-      "validityEnd": "2029-12-31T23:00:00"
-    },
-    {
-      "brpCode": "48500",
-      "brpName": "Kinect Energy Sweden AB",
-      "businessId": "556531-0736",
-      "codingScheme": "NSE",
-      "country": "SE",
-      "validityStart": "2016-12-31T23:00:00",
       "validityEnd": "2029-12-31T23:00:00"
     },
     {
