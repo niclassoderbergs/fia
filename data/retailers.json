@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T04:13:38.070Z",
-  "runId": "20261201-041338",
+  "fetchedAt": "2026-12-04T03:52:15.209Z",
+  "runId": "20261204-035215",
   "source": "/EXP01/Retailers",
   "count": 266,
   "rows": [
@@ -545,7 +545,7 @@
       "country": "SE"
     },
     {
-      "reCode": "22X20121009",
+      "reCode": "22X20121009---F4",
       "reName": "Yuso BV",
       "codingScheme": "EIC",
       "country": "SE"

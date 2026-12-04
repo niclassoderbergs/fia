@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-01T04:13:38.070Z",
-  "runId": "20261201-041338",
+  "fetchedAt": "2026-12-04T03:52:15.209Z",
+  "runId": "20261204-035215",
   "source": "/EXP01/BalanceResponsibleParties",
   "count": 91,
   "rows": [
@@ -149,7 +149,7 @@
       "validityEnd": "2029-12-31T23:00:00"
     },
     {
-      "brpCode": "22X20121009",
+      "brpCode": "22X20121009---F4",
       "brpName": "Yuso BV",
       "businessId": "0848.296.771",
       "codingScheme": "EIC",
