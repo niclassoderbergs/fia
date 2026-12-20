@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-04T03:39:59.843Z",
-  "runId": "20261104-033959",
+  "fetchedAt": "2026-12-20T03:45:16.415Z",
+  "runId": "20261220-034516",
   "source": "/EXP01/BalanceServiceProviders",
-  "count": 36,
+  "count": 37,
   "rows": [
     {
       "bspCode": "11000",
@@ -239,6 +239,13 @@
       "bspCode": "7080010014337",
       "bspName": "Twig Energy ApS",
       "businessId": "42377449 / 931009729",
+      "codingScheme": "GS1",
+      "country": "SE"
+    },
+    {
+      "bspCode": "7080010018243",
+      "bspName": "Elmera Energy AS",
+      "businessId": "933312232",
       "codingScheme": "GS1",
       "country": "SE"
     },
