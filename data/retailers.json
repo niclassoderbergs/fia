@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-04T03:52:15.209Z",
-  "runId": "20261204-035215",
+  "fetchedAt": "2026-12-31T03:42:27.396Z",
+  "runId": "20261231-034227",
   "source": "/EXP01/Retailers",
-  "count": 266,
+  "count": 268,
   "rows": [
     {
       "reCode": "10000",
@@ -731,6 +731,12 @@
       "country": "SE"
     },
     {
+      "reCode": "30XROHLPVI-----L",
+      "reName": "Helpvolt Instal srl",
+      "codingScheme": "EIC",
+      "country": "SE"
+    },
+    {
       "reCode": "30XROOPTIMIZEPW1",
       "reName": "Optimize Power S.R.L.",
       "codingScheme": "EIC",
@@ -1118,6 +1124,12 @@
       "reCode": "48800",
       "reName": "Bixia AB",
       "codingScheme": "NSE",
+      "country": "SE"
+    },
+    {
+      "reCode": "48X000000000333U",
+      "reName": "Quark Energy Trading Limited",
+      "codingScheme": "EIC",
       "country": "SE"
     },
     {

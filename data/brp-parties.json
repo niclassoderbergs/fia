@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-12-04T03:52:15.209Z",
-  "runId": "20261204-035215",
+  "fetchedAt": "2026-12-31T03:42:27.396Z",
+  "runId": "20261231-034227",
   "source": "/EXP01/BalanceResponsibleParties",
-  "count": 91,
+  "count": 93,
   "rows": [
     {
       "brpCode": "10000",
@@ -155,6 +155,15 @@
       "codingScheme": "EIC",
       "country": "SE",
       "validityStart": "2026-10-31T23:00:00",
+      "validityEnd": "2029-12-31T23:00:00"
+    },
+    {
+      "brpCode": "30XROHLPVI-----L",
+      "brpName": "Helpvolt Instal srl",
+      "businessId": "J2022000295220",
+      "codingScheme": "EIC",
+      "country": "SE",
+      "validityStart": "2026-02-15T23:00:00",
       "validityEnd": "2029-12-31T23:00:00"
     },
     {
@@ -371,6 +380,15 @@
       "codingScheme": "NSE",
       "country": "SE",
       "validityStart": "2016-12-31T23:00:00",
+      "validityEnd": "2029-12-31T23:00:00"
+    },
+    {
+      "brpCode": "48X000000000333U",
+      "brpName": "Quark Energy Trading Limited",
+      "businessId": "13051162",
+      "codingScheme": "EIC",
+      "country": "SE",
+      "validityStart": "2026-09-24T22:00:00",
       "validityEnd": "2029-12-31T23:00:00"
     },
     {
